@@ -1,6 +1,7 @@
 name: Aggiorna manifest
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - "assets/**"
